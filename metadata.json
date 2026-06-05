@@ -1,0 +1,6 @@
+{
+  "name": "Jelly FIT",
+  "description": "A customized RPE and 1RM calculation app for weightlifting, featuring a modern glassmorphic UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
